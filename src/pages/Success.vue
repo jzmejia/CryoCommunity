@@ -6,7 +6,7 @@
           <v-card outlined rounded="lg">
             <v-card-title>Thank you! </v-card-title>
             <v-card-subtitle>
-              Your message has been recieved.
+              Your message has been received.
             </v-card-subtitle>
             <v-card-actions>
               <v-btn small depressed to="/">
